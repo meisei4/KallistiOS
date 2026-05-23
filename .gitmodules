@@ -1,0 +1,9 @@
+[submodule "examples/dreamcast/raylib/gldc_sphere/GLdc"]
+	path = examples/dreamcast/raylib/gldc_sphere/GLdc
+	url = https://gitlab.com/meisei4/GLdc.git
+	;branch = demo-32-byte-vertex
+	branch = master ; for 64 byte vertex + polygonMode/misc-patches
+[submodule "examples/dreamcast/raylib/gldc_sphere/raylib_dc"]
+	path = examples/dreamcast/raylib/gldc_sphere/raylib_dc
+	url = https://github.com/raylib4Consoles/raylib.git
+	branch = raylib4Consoles_6.0
